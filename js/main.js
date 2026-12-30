@@ -184,21 +184,9 @@
     ).observe(canvas);
   }
 
-  /* ---------- Contact form ---------- */
-  const form = document.getElementById('contactForm');
-  const success = document.getElementById('formSuccess');
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      // Hook up your form backend here (Formspree, Netlify Forms, own API, ...)
-      success.hidden = false;
-      form.reset();
-    });
-  }
+  /* ---------- Fail closed for stale contact HTML ---------- */
+  const staleForm=document.getElementById('contactForm');
+  if(staleForm){staleForm.method='post';staleForm.action='/api/lead';staleForm.addEventListener('submit',e=>{e.preventDefault();const s=document.getElementById('formSuccess');if(s){s.hidden=false;s.textContent='The form needs to be refreshed before sending. Email thomas@compassmarketing.ai directly; no request was sent.';}});}
 
   /* ---------- Footer year ---------- */
   document.getElementById('year').textContent = new Date().getFullYear();

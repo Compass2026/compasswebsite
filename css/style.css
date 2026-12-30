@@ -882,3 +882,21 @@ img, svg { display: block; max-width: 100%; }
   .reveal { opacity: 1; transform: none; }
   .hero-title .line-inner { transform: none; }
 }
+
+/* Canonical inquiry receipt and fail-closed contact fallback. */
+#growthInquiryFields{border:0;margin:0;padding:0;min-inline-size:0;}
+#growthInquiryFields[hidden]{display:none;}
+.lead-visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.lead-status:not(:empty){margin-top:16px;padding:12px;border:1px solid var(--line);border-radius:10px;color:var(--cream);line-height:1.5;}
+.lead-status:focus-visible,.lead-fallback a:focus-visible{outline:2px solid var(--orange-300);outline-offset:3px;}
+#growthInquiryForm .form-note{color:var(--text-dim);}
+.lead-fallback{color:var(--cream);overflow-wrap:anywhere;}
+#growthInquiryForm .lead-fallback a{color:var(--orange-300);text-decoration:underline;}
+#phoneNote{display:block;color:var(--text-dim);font-size:.8rem;margin-top:6px;}
+.loader{animation:lead-loader-exit .4s 3s forwards;}
+.loader.done{animation:none;}
+@keyframes lead-loader-exit{to{opacity:0;visibility:hidden;}}
+
+/* Keep mobile marquee within viewport instead of exposing rotated edges. */
+@media (max-width:720px){.marquee{transform:none;}}
+@media (min-width:721px){.marquee{margin-inline:1.15vw;}}
