@@ -13,6 +13,7 @@
   <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.loader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -373,7 +374,7 @@
   <section class="cta" id="contact">
     <div class="cta-glow" aria-hidden="true"></div>
     <div class="container cta-inner">
-      <div class="cta-copy reveal">
+      <div class="cta-copy">
         <h2>Ready to find<br><em>true north?</em></h2>
         <p>Get a free growth plan — a no-pitch, 30-minute session where we audit your funnel and hand you three moves you can make immediately. Keep them, or let us run them.</p>
         <ul class="cta-list">
@@ -382,31 +383,23 @@
           <li>Zero obligation, zero fluff</li>
         </ul>
       </div>
-      <form class="cta-form reveal" id="contactForm" novalidate>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Jordan Banks" required>
+      <form class="cta-form" id="growthInquiryForm" method="post" action="/api/lead">
+        <p id="growthInquiryUnavailable" class="form-note">The online form is unavailable. Please email us directly using the address below.</p>
+        <fieldset id="growthInquiryFields" disabled hidden>
+          <legend class="lead-visually-hidden">Request your free growth plan</legend>
+          <div class="form-row">
+            <div class="form-field"><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Jordan Banks" autocomplete="name" maxlength="200" required></div>
+            <div class="form-field"><label for="company">Company (optional)</label><input type="text" id="company" name="company" placeholder="Banks Plumbing Co." autocomplete="organization" maxlength="200"></div>
           </div>
-          <div class="form-field">
-            <label for="company">Company</label>
-            <input type="text" id="company" name="company" placeholder="Banks Plumbing Co.">
-          </div>
-        </div>
-        <div class="form-field">
-          <label for="email">Work email</label>
-          <input type="email" id="email" name="email" placeholder="jordan@company.com" required>
-        </div>
-        <div class="form-field">
-          <label for="goal">What does winning look like?</label>
-          <textarea id="goal" name="goal" rows="4" placeholder="Double our qualified leads by Q2..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-lg btn-block">Claim My Free Growth Plan <span class="btn-arrow">→</span></button>
+          <div class="form-field"><label for="email">Work email</label><input type="email" id="email" name="email" placeholder="jordan@company.com" autocomplete="email" maxlength="254" required></div>
+          <div class="form-field"><label for="phone">Phone (optional)</label><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="60" aria-describedby="phoneNote"><small id="phoneNote">We may call to respond to your inquiry. Providing a number does not authorize SMS messages.</small></div>
+          <div class="form-field"><label for="goal">What does winning look like? (optional)</label><textarea id="goal" name="goal" rows="4" placeholder="Double our qualified leads by Q2..." maxlength="3000"></textarea></div>
+          <div hidden aria-hidden="true"><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off" maxlength="200"></div>
+          <button id="growthInquirySubmit" type="submit" class="btn btn-primary btn-lg btn-block">Claim My Free Growth Plan <span class="btn-arrow">→</span></button>
+        </fieldset>
+        <p id="growthInquiryStatus" class="lead-status" role="status" aria-live="polite" tabindex="-1"></p>
+        <p class="form-note lead-fallback">Prefer email? <a href="mailto:thomas@compassmarketing.ai">thomas@compassmarketing.ai</a></p>
         <p class="form-note">We reply within one business day. No spam, ever. By submitting, you agree to our <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
-        <div class="form-success" id="formSuccess" hidden>
-          <strong>Heading locked in. 🧭</strong>
-          <span>We got your message — expect a reply within one business day.</span>
-        </div>
       </form>
     </div>
   </section>
@@ -456,5 +449,6 @@
   </footer>
 
   <script src="js/main.js" defer></script>
+  <script src="js/contact-intake.js" defer></script>
 </body>
 </html>
