@@ -13,6 +13,12 @@
   <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Legible business-number links on the dark hero/contact cards; preserve the existing form. */
+    .hero-trust a[href^="tel:"], .cta-list a[href^="tel:"] { color: #ffb06b; font-weight: 600; text-underline-offset: 3px; }
+    .hero-trust a[href^="tel:"]:focus-visible, .cta-list a[href^="tel:"]:focus-visible { outline: 2px solid #ffb06b; outline-offset: 4px; }
+    main section[id], section[id] { scroll-margin-top: 88px; }
+  </style>
   <noscript><style>.loader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
@@ -58,8 +64,8 @@
       <nav class="nav-links" id="navLinks" aria-label="Primary">
         <a href="#services">Services</a>
         <a href="#process">The Compass Way</a>
-        <a href="#results">Results</a>
-        <a href="#testimonials">Clients</a>
+        <a href="#results">Zero Day Audit</a>
+        <a href="#testimonials">Compass Connect</a>
         <a href="#contact" class="btn btn-nav">Get a Free Growth Plan</a>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -89,19 +95,14 @@
           <span class="line"><span class="line-inner accent">EXECUTION.</span></span>
         </h1>
         <p class="hero-sub reveal">
-          Most agencies hand you a map and wish you luck. We grab the wheel.
-          Compass Marketing builds the strategy, runs the campaigns, and drives
-          your brand to the numbers that matter.
+          Marketing should have a clear direction. Compass Marketing helps service businesses build their search visibility, publish useful content and connect marketing to measurable inquiries.
         </p>
         <div class="hero-cta reveal">
-          <a href="#contact" class="btn btn-primary btn-lg">Point Us North <span class="btn-arrow">→</span></a>
-          <a href="#results" class="btn btn-ghost btn-lg">See the Proof</a>
+          <a href="#contact" class="btn btn-primary btn-lg">Request a free growth plan <span class="btn-arrow">→</span></a>
+          <a href="#results" class="btn btn-ghost btn-lg">See the Zero Day Audit</a>
         </div>
         <div class="hero-trust reveal">
-          <div class="trust-avatars" aria-hidden="true">
-            <span class="avatar">JT</span><span class="avatar">MR</span><span class="avatar">KL</span><span class="avatar">+</span>
-          </div>
-          <p><strong>120+ brands</strong> trusted us to find their true north last year</p>
+          <p><strong>Talk to Compass:</strong> <a href="tel:+13166883359">(316) 688-3359</a></p>
         </div>
       </div>
 
@@ -170,22 +171,23 @@
 
   <!-- ======= STATS ======= -->
   <section class="stats" id="stats">
+    <div class="container"><p class="section-tag">OUR STANDARD WEEKLY GROWTH PROGRAM · TAILORED TO YOUR BUSINESS AND AGREED SCOPE</p></div>
     <div class="container stats-grid">
       <div class="stat reveal">
-        <div class="stat-num"><span class="count" data-target="312" data-suffix="%">0</span></div>
-        <p>Average ROI our clients see within 12 months</p>
+        <div class="stat-num"><span>5</span></div>
+        <p>Social posts each week, including 2 short videos</p>
       </div>
       <div class="stat reveal">
-        <div class="stat-num"><span class="count" data-target="120" data-suffix="+">0</span></div>
-        <p>Brands guided to their true north</p>
+        <div class="stat-num"><span>3</span></div>
+        <p>Website articles each week</p>
       </div>
       <div class="stat reveal">
-        <div class="stat-num">$<span class="count" data-target="48" data-suffix="M">0</span></div>
-        <p>In client revenue generated last year</p>
+        <div class="stat-num"><span>5</span></div>
+        <p>Google Business Profile posts each week</p>
       </div>
       <div class="stat reveal">
-        <div class="stat-num"><span class="count" data-target="97" data-suffix="%">0</span></div>
-        <p>Client retention — they stay because it works</p>
+        <div class="stat-num"><span>1</span></div>
+        <p>New keyword-driven website page each week</p>
       </div>
     </div>
   </section>
@@ -195,7 +197,7 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="section-tag">WHAT WE DO</span>
-        <h2>Every weapon you need.<br><em>One team aiming them.</em></h2>
+        <h2>One growth strategy.<br><em>One accountable team.</em></h2>
         <p>No hand-offs between vendors. No finger-pointing. One squad, one strategy, one scoreboard.</p>
       </div>
       <div class="services-grid">
@@ -204,7 +206,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
           </div>
           <h3>Search &amp; SEO</h3>
-          <p>Own the results page. Technical SEO, content engines, and local dominance that compound month after month.</p>
+          <p>Technical SEO, location and service research, and useful website content designed to improve search visibility.</p>
           <span class="service-link">Rank higher <i>→</i></span>
         </article>
         <article class="service-card reveal">
@@ -212,7 +214,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 1 1 16.1-3.8z"/><path d="M9 10h6M9 13.5h4"/></svg>
           </div>
           <h3>AEO — Answer Engine Optimization</h3>
-          <p>Be the answer, not just a link. Featured snippets, FAQs, and schema built so answer boxes and voice assistants quote you first.</p>
+          <p>Clear answers, useful FAQs and structured data help search engines understand your expertise and services.</p>
           <span class="service-link">Own the answer <i>→</i></span>
         </article>
         <article class="service-card reveal">
@@ -220,7 +222,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.9 2.3L22.2 18.2l-2.3.9L19 21.4l-.9-2.3-2.3-.9 2.3-.9z"/></svg>
           </div>
           <h3>GEO — Generative Engine Optimization</h3>
-          <p>Show up where AI answers. When ChatGPT, Perplexity, and Google AI recommend brands, we make sure yours is the one they cite.</p>
+          <p>We build clear, authoritative and useful content for AI discovery, and track observed mentions and citations where available.</p>
           <span class="service-link">Get cited by AI <i>→</i></span>
         </article>
         <article class="service-card reveal">
@@ -228,7 +230,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
           </div>
           <h3>Paid Media</h3>
-          <p>Google, Meta, TikTok, YouTube — bought like a sniper, not a shotgun. Every dollar tracked to revenue.</p>
+          <p>Paid campaigns on appropriate platforms, with clear targeting and conversion tracking wherever supported.</p>
           <span class="service-link">Scale spend <i>→</i></span>
         </article>
         <article class="service-card reveal">
@@ -244,7 +246,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
           </div>
           <h3>Web Design &amp; CRO</h3>
-          <p>Sites that load in a blink and convert like a closer. Built to sell, tested relentlessly, never "set and forget."</p>
+          <p>Mobile-friendly websites, clear service pages and tested conversion paths. Improve performance based on evidence.</p>
           <span class="service-link">Convert more <i>→</i></span>
         </article>
         <article class="service-card reveal">
@@ -252,7 +254,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h3a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-3M3 10v4a2 2 0 0 0 2 2h3l5 4V4L8 8H5a2 2 0 0 0-2 2z"/></svg>
           </div>
           <h3>Social &amp; Content</h3>
-          <p>Feeds that build fandoms. Strategy, production, and community management that turns followers into buyers.</p>
+          <p>Consistent, brand-aligned photos, short videos and helpful content that show what your business does best.</p>
           <span class="service-link">Build the crowd <i>→</i></span>
         </article>
         <article class="service-card reveal">
@@ -260,7 +262,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
           </div>
           <h3>Analytics &amp; Growth Ops</h3>
-          <p>Dashboards you'll actually open. Attribution, forecasting, and a monthly war-room review of what's next.</p>
+          <p>Compass Connect brings supported lead sources, follow-up and reporting into an organized workspace. Track what matters as connections are verified.</p>
           <span class="service-link">Know the numbers <i>→</i></span>
         </article>
       </div>
@@ -279,13 +281,13 @@
         <article class="process-card reveal" data-dir="N">
           <div class="process-letter">N</div>
           <h3>Navigate</h3>
-          <p>Deep-dive audit of your market, competitors, and funnel. We find where the growth is hiding and chart the route to it.</p>
+          <p>Start with the Compass Zero Day Audit: website, SEO, maps, social, AI visibility and lead capture. We identify verified gaps and establish the measurement baseline.</p>
           <span class="process-step">Step 01</span>
         </article>
         <article class="process-card reveal" data-dir="E">
           <div class="process-letter">E</div>
           <h3>Execute</h3>
-          <p>Campaigns launch in weeks, not quarters. Creative, media, and web ship on a sprint cadence with zero excuses.</p>
+          <p>Execute a consistent content and website growth program while testing campaign and conversion opportunities.</p>
           <span class="process-step">Step 02</span>
         </article>
         <article class="process-card reveal" data-dir="S">
@@ -297,75 +299,65 @@
         <article class="process-card reveal" data-dir="W">
           <div class="process-letter">W</div>
           <h3>Win</h3>
-          <p>Transparent reporting tied to revenue, not vanity metrics. You see exactly what you made — then we raise the target.</p>
+          <p>Measure visibility, actual inquiries and business outcomes where attribution is available; agree on next priorities together.</p>
           <span class="process-step">Step 04</span>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ======= RESULTS ======= -->
+  <!-- ======= AUDIT / GROWTH ROADMAP ======= -->
   <section class="results" id="results">
     <div class="container">
       <div class="section-head section-head-light reveal">
-        <span class="section-tag">THE PROOF</span>
-        <h2>We don't promise.<br><em>We post numbers.</em></h2>
+        <span class="section-tag">COMPASS ZERO DAY AUDIT</span>
+        <h2>Is your business pointing<br><em>in the right direction?</em></h2>
+        <p>We start with evidence, not guesses. Benchmark your digital footprint, compare it with your growth goals, and build a prioritized plan.</p>
       </div>
       <div class="results-grid">
         <article class="result-card reveal">
-          <span class="result-industry">Home Services</span>
-          <div class="result-metric">+<span class="count" data-target="418" data-suffix="%">0</span></div>
-          <p class="result-label">Qualified leads in 9 months</p>
-          <p class="result-desc">Local SEO overhaul plus a rebuilt landing funnel took a regional HVAC company from page 3 to owning the map pack in 14 cities.</p>
+          <span class="result-industry">Days 0–30</span>
+          <div class="result-metric">01</div>
+          <p class="result-label">Establish the baseline</p>
+          <p class="result-desc">Review website health, local listings, keyword visibility, content and conversion paths. Identify real gaps and establish what can be measured.</p>
         </article>
         <article class="result-card reveal">
-          <span class="result-industry">E-Commerce</span>
-          <div class="result-metric"><span class="count" data-target="5" data-suffix=".2x">0</span></div>
-          <p class="result-label">Return on ad spend, sustained</p>
-          <p class="result-desc">Creative testing engine plus full-funnel Meta and Google restructure scaled a DTC brand past $1M/month without ROAS decay.</p>
+          <span class="result-industry">Day 60</span>
+          <div class="result-metric">02</div>
+          <p class="result-label">Execute the growth plan</p>
+          <p class="result-desc">Improve priority pages, publish useful content, strengthen local presence and align campaigns with actual customer intent.</p>
         </article>
         <article class="result-card reveal">
-          <span class="result-industry">B2B SaaS</span>
-          <div class="result-metric">-<span class="count" data-target="63" data-suffix="%">0</span></div>
-          <p class="result-label">Cost per demo booked</p>
-          <p class="result-desc">Repositioned the brand, rewrote the site, and rebuilt paid search around intent — same budget, nearly 3x the pipeline.</p>
+          <span class="result-industry">Day 90</span>
+          <div class="result-metric">03</div>
+          <p class="result-label">Measure and refine</p>
+          <p class="result-desc">Compare verified search visibility, website activity and tracked inquiries with the starting baseline. Adjust the plan based on actual evidence.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ======= TESTIMONIALS ======= -->
+  <!-- ======= COMPASS CONNECT ======= -->
   <section class="testimonials" id="testimonials">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-tag">CLIENT LOVE</span>
-        <h2>Don't take our word for it.<br><em>Take theirs.</em></h2>
+        <span class="section-tag">COMPASS CONNECT</span>
+        <h2>Turn visibility into<br><em>accountable follow-up.</em></h2>
+        <p>Our lead management platform is designed to organize inquiries and keep the next action clear. Capabilities depend on the connections enabled for your business.</p>
       </div>
       <div class="testimonial-grid">
-        <figure class="testimonial-card reveal">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>"Every agency before Compass talked about impressions. Compass talks about revenue. First quarter with them beat our entire previous year of leads."</blockquote>
-          <figcaption>
-            <span class="t-avatar">DM</span>
-            <div><strong>Dana Whitfield</strong><span>CEO, Whitfield &amp; Sons Roofing</span></div>
-          </figcaption>
-        </figure>
-        <figure class="testimonial-card testimonial-featured reveal">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>"They rebuilt our brand, our site, and our whole funnel in eight weeks. It felt less like hiring an agency and more like adding a growth team that never sleeps."</blockquote>
-          <figcaption>
-            <span class="t-avatar">RK</span>
-            <div><strong>Rachel Kim</strong><span>Founder, Luma Skincare</span></div>
-          </figcaption>
-        </figure>
-        <figure class="testimonial-card reveal">
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>"The monthly reports are the first ones I've ever actually read. Clear, honest, tied to dollars. Retention says it all — we're in year three."</blockquote>
-          <figcaption>
-            <span class="t-avatar">MO</span>
-            <div><strong>Marcus Odell</strong><span>VP Marketing, TrailForge Gear</span></div>
-          </figcaption>
-        </figure>
+        <article class="testimonial-card reveal">
+          <h3>Capture inquiries</h3>
+          <p>Connect supported website forms, calls and messages to your lead workspace as each source is verified.</p>
+        </article>
+        <article class="testimonial-card testimonial-featured reveal">
+          <h3>Manage follow-up</h3>
+          <p>Keep lead history, status and next steps organized so the team knows who is responsible.</p>
+        </article>
+        <article class="testimonial-card reveal">
+          <h3>Measure real outcomes</h3>
+          <p>Separate website traffic, inquiries and actual sales outcomes. Build reporting on recorded evidence, not estimated results.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -378,9 +370,10 @@
         <h2>Ready to find<br><em>true north?</em></h2>
         <p>Get a free growth plan — a no-pitch, 30-minute session where we audit your funnel and hand you three moves you can make immediately. Keep them, or let us run them.</p>
         <ul class="cta-list">
-          <li>Full funnel &amp; competitor audit</li>
+          <li>Compass Zero Day Audit introduction</li>
           <li>Three prioritized growth plays</li>
           <li>Zero obligation, zero fluff</li>
+          <li><a href="tel:+13166883359">Call (316) 688-3359</a></li>
         </ul>
       </div>
       <form class="cta-form" id="growthInquiryForm" method="post" action="/api/lead">
@@ -428,12 +421,14 @@
           <h4>Agency</h4>
           <a href="#services">Services</a>
           <a href="#process">The Compass Way</a>
-          <a href="#results">Results</a>
+          <a href="#results">Zero Day Audit</a>
+          <a href="#testimonials">Compass Connect</a>
         </div>
         <div>
           <h4>Connect</h4>
           <a href="#contact">Get a Growth Plan</a>
           <a href="mailto:hello@compassmarketing.ai">hello@compassmarketing.ai</a>
+          <a href="tel:+13166883359">(316) 688-3359</a>
         </div>
         <div>
           <h4>Legal</h4>
