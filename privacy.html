@@ -66,7 +66,7 @@
         <p>Plain-language answers to what we collect, why we collect it, and the control you have over it. No fine-print games.</p>
         <div class="legal-meta">
           <span>Effective: <strong>September 24, 2026</strong></span>
-          <span>Last updated: <strong>December 28, 2026</strong></span>
+          <span>Last updated: <strong>December 30, 2026</strong></span>
         </div>
       </div>
     </section>
@@ -101,7 +101,7 @@
             <p>This Privacy Policy explains how Compass Marketing ("<strong>Compass</strong>," "<strong>we</strong>," "<strong>us</strong>," or "<strong>our</strong>") collects, uses, shares, and protects personal information when you visit <strong>compassmarketing.ai</strong> (the "<strong>Site</strong>"), request a free growth plan, or otherwise communicate with us.</p>
             <p>This policy does not cover personal information we process on behalf of our clients while delivering marketing services (for example, a client's customer lists or ad-platform data). That information is handled under our written agreement with that client and the client's own privacy policy.</p>
             <div class="legal-callout">
-              <p><strong>The short version:</strong> we collect what you choose to send us through the contact form or email, plus basic technical data our hosting provider logs automatically. We use it to reply to you and run our business. We don't sell your personal information, and we don't run third-party advertising trackers on this Site.</p>
+              <p><strong>The short version:</strong> we collect what you choose to send us through the contact form or email, plus basic technical data our hosting provider logs automatically and optional website analytics if you choose to allow them. We use this information to reply to you, run our business, and understand website performance. We don't sell your personal information, and we don't run third-party advertising trackers on this Site.</p>
             </div>
           </section>
 
@@ -118,6 +118,7 @@
 
             <h3>Information collected automatically</h3>
             <p>Like most websites, the servers that host our Site automatically record standard technical information when you visit, such as your IP address, browser type and version, device and operating system, referring URL, pages requested, and the date and time of your visit. This data is used to deliver the Site, keep it secure, and diagnose problems.</p>
+            <p>If you allow optional Google Analytics, we measure homepage visits, referring website origins, basic browser/device information, contact-link clicks and newly confirmed inquiry events. We do not send the names, email addresses, phone numbers, company information, message contents or inquiry identifiers from your form to Analytics. A contact-link click is not a completed call or inquiry.</p>
 
             <h3>Information from other sources</h3>
             <p>We may receive business contact information about you from publicly available sources (such as your company's website or professional networking profiles), from referral partners, or from people who introduce us to you. We combine this with information you provide only to understand your business and follow up on your inquiry.</p>
@@ -140,7 +141,7 @@
             <h2><span class="legal-num">04</span> How we share your information</h2>
             <p><strong>We do not sell your personal information, and we do not share it for cross-context behavioral advertising.</strong> We share it only as described below:</p>
             <ul>
-              <li><strong>Service providers.</strong> Vendors that help us run our business — such as website hosting, email, form handling, scheduling, CRM, and productivity tools — process information on our behalf and only as we instruct.</li>
+              <li><strong>Service providers.</strong> Vendors that help us run our business — such as website hosting, email, form handling, scheduling, CRM, optional Google Analytics, and productivity tools — process information on our behalf and only as we instruct.</li>
               <li><strong>Professional advisors.</strong> Lawyers, accountants, and insurers, under duties of confidentiality.</li>
               <li><strong>Legal and safety.</strong> When we believe disclosure is required by law, subpoena, or court order, or is necessary to protect the rights, property, or safety of Compass, our clients, or others.</li>
               <li><strong>Business transfers.</strong> In connection with a merger, acquisition, financing, or sale of all or part of our business, subject to this policy's protections.</li>
@@ -151,7 +152,9 @@
           <section id="cookies">
             <h2><span class="legal-num">05</span> Cookies &amp; tracking</h2>
             <p>This Site is built to be lightweight. We host our own fonts and don't load third-party advertising pixels, social-media trackers, or cross-site tracking cookies. Your browser may store small technical items (such as cached files) needed for the Site to load and work properly.</p>
-            <p>If we add analytics or other cookies in the future, we'll update this policy first and, where the law requires, ask for your consent. You can block or delete cookies at any time through your browser settings.</p>
+            <p>Optional Google Analytics is only loaded after you affirmatively select Allow analytics. It uses cookies and device/browser information to measure site use and selected events; advertising personalization and Google signals are disabled in our website tag. Our analytics cookies are limited to the public website, not our client CRM or Executive OS. No third-party analytics requests are made before you choose to allow them. Read about <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
+            <p>Declining analytics does not affect the form, telephone or other website features. You can withdraw or change your choice using the Analytics preferences button below or in the homepage footer. Your choice is stored in this browser for up to 180 days; you can also clear cookies and site data through your browser settings. A Global Privacy Control signal disables optional analytics.</p>
+            <p><button type="button" id="compassAnalyticsSettings" class="analytics-preference" hidden>Analytics preferences</button></p>
             <p><strong>Global Privacy Control.</strong> Where required by law, we treat a Global Privacy Control (GPC) signal from your browser as a valid request to opt out of the sale or sharing of your personal information. Because we don't sell or share personal information for targeted advertising, there is currently nothing to opt out of — but we honor the signal all the same.</p>
           </section>
 
@@ -194,7 +197,7 @@
             <ul>
               <li><strong>Identifiers</strong> — such as name, email address, and IP address.</li>
               <li><strong>Professional or employment-related information</strong> — such as company name and job title.</li>
-              <li><strong>Internet or network activity</strong> — such as browser and device information and pages viewed, from server logs.</li>
+              <li><strong>Internet or network activity</strong> — such as browser and device information and pages viewed, from server logs and optional analytics if you allow them.</li>
               <li><strong>Inferences</strong> — such as your business's marketing needs, based on what you tell us.</li>
             </ul>
             <p>We collect these categories from the sources and for the purposes described in sections 02 and 03, and disclose them for business purposes only to the categories of recipients listed in section 04. We do not sell or share (as those terms are defined under California law) personal information, and we have no actual knowledge of selling or sharing the personal information of consumers under 16. We do not use or disclose sensitive personal information for purposes that would give rise to a right to limit its use.</p>
@@ -289,5 +292,12 @@
   </footer>
 
   <script src="js/main.js" defer></script>
+  <aside id="compassAnalyticsChoice" class="analytics-choice" hidden aria-labelledby="compassAnalyticsTitle">
+    <h2 id="compassAnalyticsTitle">Your analytics choices</h2>
+    <p>With your permission, we use Google Analytics to understand website visits and confirmed inquiries. We do not send your form details to Analytics. The site works either way. <a href="privacy.html#cookies">Privacy policy</a></p>
+    <div class="analytics-actions"><button type="button" id="compassAnalyticsDecline">Decline analytics</button><button type="button" id="compassAnalyticsAllow">Allow analytics</button></div>
+  </aside>
+  <span id="compassAnalyticsStatus" class="analytics-status" role="status" aria-live="polite"></span>
+  <script src="js/compass-analytics.js" defer></script>
 </body>
 </html>

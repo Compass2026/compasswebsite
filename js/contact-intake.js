@@ -17,7 +17,7 @@ form.addEventListener('submit',async e=>{e.preventDefault();if(busy)return;if(!f
    id=crypto.randomUUID();digest=await fingerprint(id,payload);
  }attempt={id,digest,at:Date.now()};setSaved(attempt);controller=new AbortController();timer=setTimeout(()=>controller.abort(),12000);
  const response=await fetch('/api/lead',{method:'POST',credentials:'same-origin',redirect:'error',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,submission_id:id}),signal:controller.signal});const result=await response.json().catch(()=>null);
- if(response.status===200&&result?.ok===true&&typeof result.inquiry_id==='string'&&receipt.test(result.inquiry_id)&&typeof result.duplicate==='boolean'){clearSaved();attempt=null;lock(false);form.reset();show('Your request was received. Expect a reply within one business day.',true);}
+ if(response.status===200&&result?.ok===true&&typeof result.inquiry_id==='string'&&receipt.test(result.inquiry_id)&&typeof result.duplicate==='boolean'){clearSaved();attempt=null;lock(false);form.reset();show('Your request was received. Expect a reply within one business day.',true);if(result.duplicate===false){try{window.dispatchEvent(new Event('compass:inquiry-received'));}catch{}}}
  else if(response.status===400&&result?.error==='invalid'){clearSaved();attempt=null;lock(false);show('Please check your contact information and try again. Your request was not accepted.',true);}
  else if(response.status===429){show('Too many attempts. Wait a minute and retry without changing the details, or email us directly.',true);}
  else{show('We could not confirm whether your request was received. Your details are retained here. Retry the same request, or email us directly instead.',true);}
